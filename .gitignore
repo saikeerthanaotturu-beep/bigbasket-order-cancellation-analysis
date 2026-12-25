@@ -1,0 +1,21 @@
+# Generated data files - do not upload to GitHub
+orders_raw.csv
+ops.db
+data/
+
+# Generated test data
+test_questions.csv
+
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
